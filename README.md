@@ -9,7 +9,7 @@
 - 💻 3+ years of hands-on experience building web applications
 - ⚛️ Strong focus on React, Next.js, React Native, Node.js, Express.js, TypeScript and modern fullstack development
 - 🔌 Experienced with REST APIs, authentication, state management, and third-party integrations
-- 🗄️ Database management with MongoDB, MySQL and Supabase
+- 🗄️ Database management with MongoDB, SQL, MySQL and Supabase
 - 🧩 Enjoy building interactive dashboards, business applications, booking systems and interactive interfaces
 - 🎨 Interested in clean UI, accessibility, performance and good user experience
 - 🔧 Proficient in collaboration and productive tools like Jira, Clickup, Slack, Teams, Figma, Git & Github etc
@@ -33,7 +33,7 @@
 - React
 - Next.js
 - React Native
-- Redux
+- Redux Toolkit
 - React Query
 - Tailwind CSS
 - Bootstrap
@@ -44,6 +44,7 @@
 - Node.js
 - Express.js
 - MongoDB
+- SQL
 - MySQL
 - Supabase
 
@@ -71,7 +72,6 @@ If you're interested in software development, collaboration or just want to conn
 
 - 🌐 [Portfolio](https://heedrhiss.vercel.app/)
 - 💼 [LinkedIn](https://linkedin.com/in/heedrhiss)
-- 🐙 [GitHub](https://github.com/heedrhiss)
 
 ---
 
